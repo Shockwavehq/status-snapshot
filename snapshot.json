@@ -1,0 +1,74 @@
+{
+  "_snapshot_kind": "independent-fallback-v1",
+  "_published_at": "2026-12-05T14:46:23Z",
+  "_expires_at": "2026-12-05T15:45:01Z",
+  "_origin_fetch": {
+    "ok": true,
+    "http_code": 200,
+    "fetched_at": "2026-12-05T14:46:23Z"
+  },
+  "payload": {
+    "_kind": "public-v1",
+    "_snapshot_at": "2026-12-05T14:45:01.899737+00:00",
+    "_served_at": "2026-12-05T14:46:01.634047+00:00",
+    "monitoring_stale": false,
+    "last_checked": "2026-12-05T14:45:01.899737+00:00",
+    "public_stale_after_min": 10,
+    "coverage_floor_pct": 50,
+    "services": [
+      {
+        "name": "AI Conversation Engine",
+        "status": "UP",
+        "severity": null,
+        "response_ms": 229,
+        "last_check": "2026-12-05T14:45:01.87985+00:00"
+      },
+      {
+        "name": "Calendar & Booking",
+        "status": "UP",
+        "severity": null,
+        "response_ms": 222,
+        "last_check": "2026-12-05T14:45:01.633712+00:00"
+      },
+      {
+        "name": "Data Pipeline",
+        "status": "UP",
+        "severity": null,
+        "response_ms": 125,
+        "last_check": "2026-12-05T14:45:01.757517+00:00"
+      },
+      {
+        "name": "SMS & Voice Delivery",
+        "status": "UP",
+        "severity": null,
+        "response_ms": 48,
+        "last_check": "2026-12-05T14:45:01.776602+00:00"
+      },
+      {
+        "name": "Webhook Gateway",
+        "status": "UP",
+        "severity": null,
+        "response_ms": 57,
+        "last_check": "2026-12-05T14:45:01.899737+00:00"
+      },
+      {
+        "name": "Website",
+        "status": "UP",
+        "severity": null,
+        "response_ms": 29,
+        "last_check": "2026-12-05T14:45:01.838498+00:00"
+      }
+    ],
+    "active_incidents": [],
+    "recent_resolved": [],
+    "metrics": {
+      "window": "90d",
+      "scope": "covered-services",
+      "avg_uptime": 98.71,
+      "avg_response_ms": 260,
+      "sla_target": 99.9,
+      "sla_met": false,
+      "sla_state": "measured"
+    }
+  }
+}
